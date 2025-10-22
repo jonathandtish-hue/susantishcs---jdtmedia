@@ -1,0 +1,32 @@
+{
+  "name": "practitioner-website-template",
+  "version": "1.0.0",
+  "description": "A reusable Next.js template for practitioners, therapists, and healers",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack -H localhost",
+    "dev:3001": "next dev --turbopack -p 3001 -H localhost",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "scrape": "node scripts/scrapeData.js",
+    "format": "node scripts/formatData.js"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "next": "15.5.6"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.6",
+    "@eslint/eslintrc": "^3"
+  }
+}
+
